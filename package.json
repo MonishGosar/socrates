@@ -1,0 +1,41 @@
+{
+  "name": "tutor",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.mjs",
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "COPILOTKIT_TELEMETRY_DISABLED=true node --use-env-proxy server.mjs",
+    "preview": "HTTPS_PROXY=http://proxy:8080 HTTP_PROXY=http://proxy:8080 NO_PROXY=127.0.0.1,localhost NODE_EXTRA_CA_CERTS=/usr/local/share/ca-certificates/environment-proxy-ca.crt npm start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@ag-ui/client": "^1.0.8",
+    "@ag-ui/core": "^1.0.8",
+    "@copilotkit/react-core": "^1.93.2",
+    "@copilotkit/runtime": "^1.93.2",
+    "@fontsource-variable/manrope": "^6.0.0",
+    "@fontsource-variable/noto-sans-gujarati": "^6.0.0",
+    "@fontsource/cinzel": "^6.0.0",
+    "@fontsource/eb-garamond": "^6.0.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/ws": "^8.18.2",
+    "https-proxy-agent": "^9.1.1",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "rxjs": "^7.8.2",
+    "typescript": "^5.9.3",
+    "ws": "^8.23.4",
+    "zod": "^4.6.7"
+  }
+}

@@ -1,0 +1,13 @@
+node_modules
+.next
+.env*
+
+.socrates-data/
+*.tsbuildinfo
+*.sqlite*
+*.log
+pr2.mjs
+probe.mjs
+live.mjs
+app/Art.tsx
+narration/library.pcm

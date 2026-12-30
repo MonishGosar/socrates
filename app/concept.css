@@ -1,0 +1,251 @@
+.sc-concept {
+  max-width: 640px;
+  margin: 18px auto;
+  --ink: #195c57;
+  --pale: #e5f3ef;
+  color: #233536;
+  line-height: 1.5;
+}
+.sc-concept b {
+  width: auto;
+  height: auto;
+  background: none;
+  animation: none;
+  border-radius: 0;
+}
+.sc-tabs,
+.sc-bottom,
+.sc-model,
+.sc-features button,
+.sc-track,
+.sc-detail {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.sc-tabs button,
+.sc-track button,
+.sc-features button {
+  border: 1px solid #d9e5e3;
+  line-height: 1.4;
+}
+.sc-tabs button[aria-pressed="true"],
+.sc-primary,
+.sc-primary:hover {
+  background: var(--ink);
+  color: white;
+}
+.sc-tabs span,
+.sc-track span {
+  opacity: 0.7;
+  font-size: 12px;
+}
+.sc-model {
+  margin: 19px auto;
+  gap: 6%;
+}
+.sc-input,
+.sc-output {
+  flex: 1;
+  max-width: 248px;
+}
+.sc-label {
+  color: #506462;
+  font-size: 13px;
+  font-weight: 660;
+}
+.sc-matrix,
+.sc-mask {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+.sc-matrix {
+  margin: 12px auto;
+  max-width: 158px;
+}
+.sc-matrix button,
+.sc-bits span {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  background: white;
+  border: 1px solid #cfdad8;
+  border-radius: 7px;
+  font-size: 20px;
+  font-weight: 650;
+  padding: 0;
+  transition: background 0.2s;
+}
+.sc-matrix button[aria-pressed="true"] {
+  background: #202527;
+}
+.sc-matrix .sc-selected {
+  outline: 2px solid #529e92;
+}
+.sc-bits span {
+  background: #f3f7f6;
+  border-color: transparent;
+}
+.sc-bits .sc-on,
+.sc-bits .sc-changed,
+.sc-features button[aria-pressed="true"],
+.sc-track button[aria-pressed="true"] {
+  background: var(--pale);
+  color: var(--ink);
+  border-color: #7eb6af;
+}
+.sc-arrow,
+.sc-key {
+  color: #617371;
+  font-size: 13px;
+}
+.sc-features {
+  margin: 14px auto;
+  display: grid;
+  gap: 10px;
+}
+.sc-features button {
+  justify-content: space-between;
+  border-radius: 12px;
+  font-size: 14px;
+}
+.sc-mask {
+  width: 38px;
+  gap: 2px;
+}
+.sc-mask i {
+  aspect-ratio: 1;
+  background: #dfe4e3;
+}
+.sc-mask i.sc-on {
+  background: var(--ink);
+}
+.sc-result {
+  font-size: 18px;
+  font-weight: 700;
+}
+.sc-note {
+  border-top: 1px solid #e4eae8;
+  padding: 13px;
+  color: #425655;
+  font-size: 14px;
+}
+.sc-bottom {
+  justify-content: space-between;
+}
+.sc-track {
+  align-items: stretch;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.sc-track button {
+  position: relative;
+  flex: 1 1 100px;
+  display: grid;
+  justify-content: start;
+  align-content: start;
+  text-align: left;
+  font-size: 14px;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+  animation: reveal 0.3s backwards;
+}
+.sc-track button:nth-child(2) {
+  animation-delay: 0.13s;
+}
+.sc-track button:nth-child(3) {
+  animation-delay: 0.26s;
+}
+.sc-track button:nth-child(4) {
+  animation-delay: 0.39s;
+}
+.sc-track button:not(:last-child):after {
+  content: "";
+  position: absolute;
+  width: 9px;
+  height: 1px;
+  background: #bccdca;
+  left: 100%;
+  top: 50%;
+}
+.sc-detail {
+  padding: 22px 0;
+  justify-content: space-between;
+  min-height: 153px;
+  border-bottom: 1px solid #e2e8e7;
+}
+.sc-detail > div {
+  animation: reveal 0.3s both;
+}
+.sc-detail b {
+  display: block;
+  margin: 8px 0;
+  font-size: 18px;
+}
+.sc-detail button {
+  border: 1px solid #d9e5e3;
+  padding: 9px;
+}
+.sc-detail button:disabled {
+  opacity: 0.3;
+}
+@media (max-width: 550px) {
+  .sc-concept {
+    margin: 10px auto;
+  }
+  .sc-tabs {
+    gap: 4px;
+  }
+  .sc-tabs button {
+    padding: 8px;
+    font-size: 12px;
+    gap: 4px;
+  }
+  .sc-model {
+    gap: 3%;
+  }
+  .sc-features button {
+    font-size: 12px;
+    padding: 8px;
+    gap: 5px;
+  }
+  .sc-mask {
+    width: 26px;
+  }
+  .sc-track {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .sc-track button {
+    font-size: 13px;
+    padding: 10px;
+    gap: 4px;
+  }
+  .sc-key {
+    font-size: 12px;
+  }
+  .sc-detail {
+    gap: 6px;
+  }
+  .sc-detail button {
+    padding: 5px;
+  }
+}
+
+.sc-prompted {
+  outline: 3px solid #7dbcb1;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 7px #e2f4f1;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sc-prompted {
+    animation: prompt-focus 1.8s ease-in-out 2;
+  }
+}
+@keyframes prompt-focus {
+  50% {
+    box-shadow: 0 0 0 11px #e2f4f1;
+  }
+}

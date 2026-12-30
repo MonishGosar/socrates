@@ -1,0 +1,315 @@
+header button.new-chat {
+  background: #202427;
+  color: white;
+  gap: 6px;
+}
+header button.new-chat:hover {
+  background: #37413d;
+}
+.resume {
+  margin: 22px auto 0;
+  color: #34625a;
+  font-size: 13px;
+}
+.resume span {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  max-width: min(50vw, 270px);
+}
+aside.journal {
+  width: min(540px, 96vw);
+  max-height: 90dvh;
+  margin: 0 0 0 auto;
+  border-radius: 21px;
+  box-shadow: 0 18px 70px #1b282424;
+}
+.shade:has(.journal) {
+  padding: 2vw;
+  display: flex;
+  align-items: center;
+  background: #18272633;
+}
+.journal p {
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+.journal .hint,
+.journal .empty {
+  font-size: 14px;
+}
+.filter,
+.chatrow,
+.chatname,
+.export,
+.ratings {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.filter {
+  border: 1px solid #dcdeda;
+  padding: 0 12px;
+  border-radius: 12px;
+  margin: 14px 0 18px;
+}
+.filter input {
+  color: #243231;
+  border: 0;
+  background: none;
+  padding: 13px 0;
+  margin: 0;
+  font: inherit;
+}
+.filter:focus-within {
+  outline: 2px solid #407f70;
+}
+.filter input:focus {
+  outline: 0;
+}
+.chatrow {
+  border-top: 1px solid #e3e6e4;
+  justify-content: space-between;
+  min-height: 72px;
+}
+.chatrow button {
+  border-radius: 12px;
+  padding: 10px;
+}
+.chatrow .chatname {
+  flex: 1;
+  min-width: 0;
+  justify-content: flex-start;
+  text-align: left;
+}
+.chatname span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.chatname small {
+  display: block;
+  font-size: 12px;
+  margin-top: 4px;
+}
+.danger {
+  color: #ae3827;
+}
+.turn {
+  margin: 16px 0;
+  padding: 14px 0;
+  border-top: 1px solid #e7eae9;
+}
+.turn p {
+  color: #263533;
+}
+.turn small {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+.turn pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+}
+.export,
+.ratings {
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.export button,
+.ratings button {
+  border: 1px solid #e1e5e4;
+  padding: 7px 11px;
+  font-size: 12px;
+}
+.ratings button svg,
+.export button svg {
+  max-width: 15px;
+  max-height: 15px;
+}
+.ratings button[aria-pressed="true"] {
+  background: #e2f1ec;
+  color: #185e54;
+  border-color: #93c6bb;
+}
+article:lang(gu),
+.turn:lang(gu),
+article:lang(gu) h2,
+article:lang(gu) p[data-beat],
+article:lang(gu) button,
+.chatname span,
+.preview {
+  font-family: "Manrope Variable", "Noto Sans Gujarati Variable", sans-serif;
+  line-height: 1.58;
+}
+article:lang(gu) h2 {
+  font-size: clamp(22px, 3vw, 30px);
+  letter-spacing: 0;
+  font-weight: 620;
+}
+article:lang(gu) p[data-beat] {
+  font-size: 17px;
+  text-align: left;
+  line-height: 1.7;
+}
+article p[data-beat] {
+  max-width: 660px;
+  margin: auto;
+  white-space: pre-line;
+}
+@media (max-width: 800px) {
+  header .tag,
+  header button span {
+    display: none;
+  }
+  header {
+    gap: 4px;
+  }
+  header button {
+    padding: 8px;
+  }
+}
+@media (max-width: 460px) {
+  header strong {
+    font-size: 17px;
+    gap: 4px;
+  }
+  header strong svg {
+    width: 22px;
+  }
+  header button,
+  header button:last-child {
+    padding: 7px;
+  }
+  .journal {
+    padding: 19px;
+  }
+  header {
+    gap: 1px;
+  }
+  .ratings button {
+    font-size: 11px;
+    padding: 6px;
+  }
+}
+.prob {
+  max-width: 540px;
+  margin: 18px auto;
+  text-align: left;
+}
+.prob-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.prob-grid > div {
+  padding: 16px;
+  border: 1px solid #dce6e3;
+  border-radius: 14px;
+}
+.prob strong {
+  font-size: 24px;
+  display: block;
+}
+.prob-grid > div > div {
+  background: #eceeee;
+  border-radius: 8px;
+  margin: 12px 0;
+}
+.prob i {
+  display: block;
+  height: 10px;
+  background: #22655e;
+  border-radius: 8px;
+  animation: grow 0.7s both;
+}
+.prob-grid > div:last-child i {
+  background: #837a9e;
+}
+.prob p {
+  margin: 15px auto;
+}
+.posterior {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #edf6f1;
+  padding: 10px 18px;
+  border-radius: 12px;
+  margin: 12px 0;
+}
+
+body:has(article) {
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+body:has(article) main {
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  padding-bottom: 22px;
+}
+body:has(article) footer,
+body:has(article) header {
+  position: relative;
+  flex-shrink: 0;
+}
+body:has(article) footer {
+  padding-top: 7px;
+  box-shadow: 0 -8px 12px #fff;
+}
+article {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+article .lastReply {
+  display: block;
+  margin: 20px auto 6px;
+  color: #62716f;
+  font-size: 12px;
+}
+.challenge {
+  border: 1px solid #cedcda;
+  border-radius: 18px;
+  padding: 14px;
+  margin: 0 auto 16px;
+}
+.challenge > div {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.challenge p {
+  font-size: 20px;
+  margin: 0 auto 12px;
+}
+.challenge button {
+  border: 1px solid #c9dad5;
+  white-space: normal;
+}
+.challenge button[aria-pressed="true"] {
+  background: #195c57;
+  color: white;
+}
+.challenge [role="status"] {
+  margin-top: 12px;
+}
+@media (max-width: 540px) {
+  body:has(article) article p[data-beat] {
+    font-size: 18px;
+    line-height: 1.45;
+  }
+  body:has(article) article h2 {
+    font-size: 28px;
+  }
+  .sc-detail {
+    padding: 14px 0;
+  }
+  .sc-track button:nth-child(2n)::after {
+    display: none;
+  }
+}

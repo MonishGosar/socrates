@@ -1,0 +1,111 @@
+.rsi-lab {
+  width: min(590px, 91vw);
+  margin: 22px auto;
+  text-align: center;
+  color: #183f3c;
+}
+.rsi-controls,
+.rsi-actions,
+.rsi-controls span,
+.rsi-score {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.rsi-controls label {
+  background: #fff;
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #dbdfdf;
+  border-radius: 16px;
+  padding: 15px;
+  transition: background 0.22s;
+}
+.rsi-controls label.active {
+  background: #f2f8f6;
+}
+.rsi-controls span {
+  justify-content: space-between;
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+.rsi-controls output {
+  font-size: 19px;
+  font-weight: 700;
+}
+.rsi-controls input {
+  accent-color: #196960;
+  width: 100%;
+  margin: 14px 0 3px;
+}
+.rsi-controls label + label input {
+  accent-color: #92503e;
+}
+.rsi-score {
+  margin: 16px auto 6px;
+  font-size: 16px;
+  font-weight: 650;
+}
+.rsi-score output {
+  font-size: 40px;
+  letter-spacing: -1px;
+}
+.rsi-scale {
+  height: 11px;
+  position: relative;
+  margin: 12px 17px 40px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #adcfc8 30%, #e4e9ea 30% 70%, #e7bfb1 70%);
+}
+.rsi-scale span,
+.rsi-scale i {
+  position: absolute;
+  transform: translateX(-50%);
+  top: 17px;
+  font-size: 13px;
+}
+.rsi-scale i {
+  width: 15px;
+  height: 23px;
+  top: -6px;
+  border-radius: 6px;
+  background: #193837;
+  border: 2px solid white;
+  box-shadow: 0 1px 5px #17232636;
+  transition: left 0.13s;
+}
+.rsi-math {
+  font:
+    24px "EB Garamond",
+    serif;
+}
+.rsi-actions {
+  gap: 6px;
+  margin: 14px auto;
+}
+.rsi-actions button {
+  border: 1px solid #d7e0de;
+  font-size: 13px;
+}
+.rsi-lab small {
+  display: block;
+  letter-spacing: 0;
+  line-height: 1.5;
+}
+@media (max-width: 500px) {
+  .rsi-controls label {
+    padding: 10px;
+  }
+  .rsi-controls span {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .rsi-actions button {
+    padding: 8px 12px;
+  }
+}
+.rsi-scale span {
+  white-space: nowrap;
+  min-width: max-content;
+}
